@@ -1,0 +1,1722 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 美國西岸旅遊行程</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f7f2;
+      --surface: #ffffff;
+      --surface-strong: #fffaf0;
+      --ink: #202124;
+      --muted: #61656f;
+      --line: #deded6;
+      --teal: #0e766e;
+      --teal-dark: #0a5d57;
+      --coral: #c7502f;
+      --amber: #b26b00;
+      --blue: #2f6f9f;
+      --shadow: 0 14px 34px rgba(32, 33, 36, 0.08);
+      --radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        linear-gradient(180deg, rgba(14, 118, 110, 0.10), transparent 260px),
+        var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.55;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .app {
+      width: min(100%, 920px);
+      margin: 0 auto;
+      padding: 14px 14px 96px;
+    }
+
+    .hero {
+      padding: 10px 2px 14px;
+    }
+
+    .eyebrow {
+      margin: 0 0 4px;
+      color: var(--teal-dark);
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    h1,
+    h2,
+    h3 {
+      letter-spacing: 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.85rem, 8vw, 3rem);
+      line-height: 1.08;
+    }
+
+    .subtitle {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin: 16px 0 8px;
+    }
+
+    .summary-pill {
+      min-height: 76px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.82);
+    }
+
+    .summary-pill strong {
+      display: block;
+      font-size: 1.25rem;
+      line-height: 1.1;
+    }
+
+    .summary-pill span {
+      display: block;
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    .tabs {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      margin: 0 -14px;
+      padding: 10px 14px;
+      border-block: 1px solid rgba(222, 222, 214, 0.85);
+      background: rgba(247, 247, 242, 0.94);
+      backdrop-filter: blur(14px);
+      scrollbar-width: none;
+    }
+
+    .tabs::-webkit-scrollbar,
+    .date-rail::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab {
+      flex: 0 0 auto;
+      min-height: 38px;
+      padding: 8px 13px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 0.9rem;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .tab:focus-visible,
+    .date-chip:focus-visible,
+    .map-link:focus-visible {
+      outline: 3px solid rgba(14, 118, 110, 0.28);
+      outline-offset: 2px;
+    }
+
+    .notice {
+      margin: 14px 0;
+      border: 1px solid rgba(199, 80, 47, 0.28);
+      border-left: 5px solid var(--coral);
+      border-radius: var(--radius);
+      background: #fff7f2;
+      box-shadow: var(--shadow);
+    }
+
+    .notice h2 {
+      margin: 0;
+      padding: 14px 14px 0;
+      font-size: 1rem;
+    }
+
+    .notice ul {
+      margin: 8px 0 0;
+      padding: 0 14px 14px 32px;
+    }
+
+    .notice li + li {
+      margin-top: 6px;
+    }
+
+    .section {
+      margin-top: 26px;
+      scroll-margin-top: 72px;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .section-title h2 {
+      margin: 0;
+      font-size: 1.34rem;
+    }
+
+    .section-title span {
+      color: var(--muted);
+      font-size: 0.84rem;
+      text-align: right;
+    }
+
+    .date-rail {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      margin: 0 -14px 14px;
+      padding: 0 14px 4px;
+      scrollbar-width: none;
+    }
+
+    .date-chip {
+      flex: 0 0 auto;
+      width: 62px;
+      min-height: 58px;
+      padding: 7px 6px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--ink);
+      text-align: center;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(32, 33, 36, 0.05);
+    }
+
+    .date-chip strong,
+    .date-chip span {
+      display: block;
+    }
+
+    .date-chip strong {
+      font-size: 0.95rem;
+      line-height: 1.2;
+    }
+
+    .date-chip span {
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 0.74rem;
+    }
+
+    .date-chip.is-next {
+      border-color: rgba(14, 118, 110, 0.55);
+      background: #e8f4f1;
+      box-shadow: 0 0 0 2px rgba(14, 118, 110, 0.10);
+    }
+
+    .date-chip.is-today {
+      border-color: rgba(199, 80, 47, 0.58);
+      background: #fff1e8;
+      box-shadow: 0 0 0 2px rgba(199, 80, 47, 0.12);
+    }
+
+    .date-chip.is-conflict {
+      border-color: rgba(199, 80, 47, 0.35);
+      background: #fff7f2;
+    }
+
+    .day-card {
+      overflow: hidden;
+      margin-bottom: 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      scroll-margin-top: 78px;
+    }
+
+    .day-card.is-today {
+      border-color: rgba(199, 80, 47, 0.50);
+      box-shadow: 0 16px 38px rgba(199, 80, 47, 0.14);
+    }
+
+    .day-card summary {
+      display: grid;
+      grid-template-columns: 70px 1fr auto;
+      gap: 10px;
+      align-items: center;
+      min-height: 76px;
+      padding: 12px;
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .day-card summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .date-box {
+      display: grid;
+      place-items: center;
+      min-height: 52px;
+      border-radius: 7px;
+      background: #eef7f5;
+      color: var(--teal-dark);
+      font-weight: 900;
+    }
+
+    .date-box span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.72rem;
+      font-weight: 800;
+    }
+
+    .day-heading h3 {
+      margin: 0;
+      font-size: 1rem;
+      line-height: 1.25;
+    }
+
+    .day-heading p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    .chevron {
+      width: 28px;
+      height: 28px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--teal-dark);
+      font-size: 1rem;
+    }
+
+    details[open] .chevron {
+      transform: rotate(180deg);
+    }
+
+    .day-body {
+      padding: 0 12px 14px;
+    }
+
+    .event-list {
+      display: grid;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .event {
+      display: grid;
+      grid-template-columns: 82px 1fr;
+      gap: 10px;
+      padding: 10px;
+      border-radius: 7px;
+      background: #f6f8f7;
+    }
+
+    .event.is-current {
+      background: #fff4ec;
+      box-shadow: inset 4px 0 0 var(--coral);
+    }
+
+    .event.is-next {
+      background: #eef7f5;
+      box-shadow: inset 4px 0 0 var(--teal);
+    }
+
+    .event time {
+      color: var(--teal-dark);
+      font-weight: 900;
+      font-size: 0.84rem;
+      overflow-wrap: anywhere;
+    }
+
+    .event strong {
+      display: block;
+      font-size: 0.95rem;
+      line-height: 1.28;
+    }
+
+    .event p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 24px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #edf0f2;
+      color: #3e4249;
+      font-size: 0.75rem;
+      font-weight: 800;
+    }
+
+    .tag.paid {
+      background: #e8f4f1;
+      color: var(--teal-dark);
+    }
+
+    .tag.todo {
+      background: #fff0dd;
+      color: var(--amber);
+    }
+
+    .tag.booked {
+      background: #eaf2f7;
+      color: var(--blue);
+    }
+
+    .map-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      margin-top: 8px;
+      padding: 7px 10px;
+      border: 1px solid rgba(14, 118, 110, 0.30);
+      border-radius: 7px;
+      background: #ffffff;
+      color: var(--teal-dark);
+      font-size: 0.82rem;
+      font-weight: 900;
+      text-decoration: none;
+    }
+
+    .booking-grid,
+    .budget-grid,
+    .list-grid {
+      display: grid;
+      gap: 10px;
+    }
+
+    .booking-card,
+    .budget-card,
+    .check-card,
+    .packing-card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .booking-card {
+      padding: 12px;
+    }
+
+    .booking-card h3,
+    .check-card h3,
+    .packing-card h3 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+    }
+
+    .booking-meta {
+      display: grid;
+      gap: 5px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .budget-card {
+      padding: 14px;
+    }
+
+    .budget-card span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    .budget-card strong {
+      display: block;
+      margin-top: 3px;
+      font-size: 1.45rem;
+      line-height: 1.1;
+    }
+
+    .cost-table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      font-size: 0.86rem;
+    }
+
+    .cost-table th,
+    .cost-table td {
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .cost-table th {
+      background: #f0f3f2;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+    }
+
+    .cost-table td:nth-child(3),
+    .cost-table td:nth-child(4) {
+      white-space: nowrap;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cost-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .check-card,
+    .packing-card {
+      padding: 12px;
+    }
+
+    .check-list {
+      display: grid;
+      gap: 9px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .check-list label {
+      display: grid;
+      grid-template-columns: 24px 1fr;
+      gap: 8px;
+      align-items: start;
+      color: var(--ink);
+      font-size: 0.92rem;
+    }
+
+    input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      margin: 2px 0 0;
+      accent-color: var(--teal);
+    }
+
+    .packing-card ul {
+      margin: 0;
+      padding-left: 19px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .packing-card li + li {
+      margin-top: 5px;
+    }
+
+    .food-list {
+      display: grid;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .food-item {
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .food-item strong {
+      display: block;
+      font-size: 0.98rem;
+    }
+
+    .food-item span {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .footer-note {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-align: center;
+    }
+
+    .current-status {
+      display: grid;
+      gap: 8px;
+      margin: 14px 0;
+      padding: 12px;
+      border: 1px solid rgba(14, 118, 110, 0.30);
+      border-radius: var(--radius);
+      background: #f1faf8;
+      box-shadow: var(--shadow);
+    }
+
+    .current-status strong {
+      font-size: 1rem;
+    }
+
+    .current-status span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .now-btn {
+      position: fixed;
+      right: 16px;
+      bottom: calc(18px + env(safe-area-inset-bottom));
+      z-index: 30;
+      min-height: 46px;
+      padding: 0 16px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--coral);
+      color: #ffffff;
+      box-shadow: 0 10px 26px rgba(199, 80, 47, 0.28);
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .now-btn:active {
+      transform: scale(0.96);
+    }
+
+    @media (min-width: 720px) {
+      .app {
+        padding-inline: 24px;
+      }
+
+      .summary-grid,
+      .budget-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .booking-grid,
+      .list-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .tabs,
+      .date-rail {
+        margin-inline: -24px;
+        padding-inline: 24px;
+      }
+
+      .day-card summary {
+        grid-template-columns: 86px 1fr auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <p class="eyebrow">2026 美國西岸</p>
+      <h1>旅遊行程</h1>
+      <p class="subtitle">05/14 Thu. 抵達 SFO - 05/27 Wed. 從 SFO 返台｜灣區、優勝美地、Vegas、大峽谷、羚羊谷、Tahoe</p>
+
+      <div class="summary-grid" aria-label="行程摘要">
+        <div class="summary-pill">
+          <strong>14天/13晚</strong>
+          <span>已確認國際機票區間</span>
+        </div>
+        <div class="summary-pill">
+          <strong>4 段航班</strong>
+          <span>BR18 / UA2449 / WN365 / BR17</span>
+        </div>
+        <div class="summary-pill">
+          <strong>4 次租車</strong>
+          <span>含 RV 與 SFO 夜間取車</span>
+        </div>
+        <div class="summary-pill">
+          <strong>費用遮罩</strong>
+          <span>公開版不顯示金額明細</span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="tabs" aria-label="主要區塊">
+      <a class="tab" href="#timeline">行程</a>
+      <a class="tab" href="#day-pages">分天</a>
+      <a class="tab" href="#bookings">預約</a>
+      <a class="tab" href="#weather-prep">天氣準備</a>
+      <a class="tab" href="#daily-prep">沙盤推演</a>
+      <a class="tab" href="#todo">待辦</a>
+      <a class="tab" href="#budget">費用</a>
+      <a class="tab" href="#packing">行李</a>
+      <a class="tab" href="#food">用餐</a>
+    </nav>
+
+    <aside class="notice" id="attention">
+      <h2>待確認重點</h2>
+      <ul>
+        <li>已確認長榮 BR17 於 05/27 01:15 從 SFO 起飛，05/28 05:40 抵達 TPE。</li>
+        <li>原本 05/28-06/05 的 Napa、Monterey、Final Presentation 與返台機票衝突，先保留待確認。</li>
+        <li>費用表與分帳資訊已於公開版遮罩。</li>
+        <li>Napa 住宿、大峽谷直升機、Vegas resort fee、05/23 與 05/24 晚餐尚未補齊。</li>
+      </ul>
+    </aside>
+
+    <aside class="current-status" id="current-status" aria-live="polite">
+      <strong>目前定位</strong>
+      <span id="current-status-text">按「定位目前時間」會打開今天卡片並跳到目前行程。</span>
+      <span id="next-status-text"></span>
+    </aside>
+
+    <section class="section" id="day-pages">
+      <div class="section-title">
+        <h2>分天快速跳轉</h2>
+        <span>同一個 HTML 內查看每日行程</span>
+      </div>
+      <div class="booking-grid">
+        <article class="booking-card"><h3>Day 1｜05/14 Thu.</h3><div class="booking-meta"><span>長榮 BR18 抵達 SFO、Enterprise 取車</span><a class="map-link" href="#d0514">跳到 Day 1</a></div></article>
+        <article class="booking-card"><h3>Day 2｜05/15 Fri.</h3><div class="booking-meta"><span>UCSF、Richmond 取 RV、前往 Yosemite</span><a class="map-link" href="#d0515">跳到 Day 2</a></div></article>
+        <article class="booking-card"><h3>Day 3｜05/16 Sat.</h3><div class="booking-meta"><span>Yosemite 園區活動</span><a class="map-link" href="#d0516">跳到 Day 3</a></div></article>
+        <article class="booking-card"><h3>Day 4｜05/17 Sun.</h3><div class="booking-meta"><span>Yosemite、晚上回 Berkeley</span><a class="map-link" href="#d0517">跳到 Day 4</a></div></article>
+        <article class="booking-card"><h3>Day 5｜05/18 Mon.</h3><div class="booking-meta"><span>還 RV、UC Berkeley、港點晚餐</span><a class="map-link" href="#d0518">跳到 Day 5</a></div></article>
+        <article class="booking-card"><h3>Day 6｜05/19 Tue.</h3><div class="booking-meta"><span>舊金山、Waymo、哈蘇相機</span><a class="map-link" href="#d0519">跳到 Day 6</a></div></article>
+        <article class="booking-card"><h3>Day 7｜05/20 Wed.</h3><div class="booking-meta"><span>上課、SFO-LAS、Caesars、Peter Luger</span><a class="map-link" href="#d0520">跳到 Day 7</a></div></article>
+        <article class="booking-card"><h3>Day 8｜05/21 Thu.</h3><div class="booking-meta"><span>Vegas 取車、開往大峽谷</span><a class="map-link" href="#d0521">跳到 Day 8</a></div></article>
+        <article class="booking-card"><h3>Day 9｜05/22 Fri.</h3><div class="booking-meta"><span>大峽谷、馬蹄灣、羚羊谷、Page</span><a class="map-link" href="#d0522">跳到 Day 9</a></div></article>
+        <article class="booking-card"><h3>Day 10｜05/23 Sat.</h3><div class="booking-meta"><span>回 Las Vegas、Outlet、Welcome Sign</span><a class="map-link" href="#d0523">跳到 Day 10</a></div></article>
+        <article class="booking-card"><h3>Day 11｜05/24 Sun.</h3><div class="booking-meta"><span>還車、Mon Ami Gabi、Sphere、回 SFO</span><a class="map-link" href="#d0524">跳到 Day 11</a></div></article>
+        <article class="booking-card"><h3>Day 12｜05/25 Mon.</h3><div class="booking-meta"><span>Lake Tahoe</span><a class="map-link" href="#d0525">跳到 Day 12</a></div></article>
+        <article class="booking-card"><h3>Day 13｜05/26 Tue.</h3><div class="booking-meta"><span>Tahoe、晚上回 SFO、還車</span><a class="map-link" href="#d0526">跳到 Day 13</a></div></article>
+        <article class="booking-card"><h3>Day 14｜05/27 Wed.</h3><div class="booking-meta"><span>長榮 BR17 返台</span><a class="map-link" href="#d0527">跳到 Day 14</a></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="weather-prep">
+      <div class="section-title">
+        <h2>天氣準備</h2>
+        <span>依 05/13 查詢預報整理</span>
+      </div>
+      <div class="booking-grid">
+        <article class="booking-card">
+          <h3>05/14-05/19 灣區 / 舊金山</h3>
+          <div class="booking-meta">
+            <span>SFO 05/14 約 19/13°C、05/19 約 21/13°C；SF 景點仍有海風。</span>
+            <span>薄外套放隨身包，金門大橋、Pier 39、藝術宮不要只穿短袖。</span>
+            <a class="map-link" href="https://forecast.weather.gov/MapClick.php?zflg=1&amp;zoneid=CAZ006" target="_blank" rel="noreferrer">舊金山天氣</a>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/15-05/17 優勝美地</h3>
+          <div class="booking-meta">
+            <span>05/15 約 26/8°C，05/16 約 23/9°C，05/17 約 23/7°C；瀑布水量高、步道可能濕滑。</span>
+            <span>防水外套、健行鞋、備用襪、fleece / 薄羽絨都要上車。</span>
+            <a class="map-link" href="https://www.nps.gov/yose/planyourvisit/weathermap.htm" target="_blank" rel="noreferrer">Yosemite 天氣</a>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/20-05/24 Las Vegas</h3>
+          <div class="booking-meta">
+            <span>05/20-05/23 約 33-36°C，乾熱；飯店、餐廳、機場冷氣強。</span>
+            <span>帽子、防曬、水、電解質；Sphere 進場前先喝水，包包減到最低。</span>
+            <a class="map-link" href="https://forecast.weather.gov/MapClick.php?textField1=36.1699&amp;textField2=-115.1398" target="_blank" rel="noreferrer">Las Vegas 天氣</a>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/21-05/22 大峽谷 / Page</h3>
+          <div class="booking-meta">
+            <span>大峽谷 05/21 約 26/6°C、05/22 約 23/3°C；Page / 羚羊谷約 31/16°C。</span>
+            <span>清晨外套、白天防曬；羚羊谷穿有口袋衣物，包包留車上。</span>
+            <a class="map-link" href="https://www.nps.gov/grca/planyourvisit/weather-condition.htm" target="_blank" rel="noreferrer">大峽谷天氣 / 路況</a>
+            <a class="map-link" href="https://forecast.weather.gov/MapClick.php?lat=36.9147&amp;lon=-111.4558" target="_blank" rel="noreferrer">Page 天氣</a>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/25-05/26 Lake Tahoe</h3>
+          <div class="booking-meta">
+            <span>05/25 約 18/2°C，夜晚接近冰點，湖邊風冷。</span>
+            <span>水上活動要保守；帶防風外套、毛巾、拖鞋、乾衣物。</span>
+            <a class="map-link" href="https://forecast.weather.gov/MapClick.php?lat=38.9332&amp;lon=-119.9843" target="_blank" rel="noreferrer">Tahoe 天氣</a>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>出發前 48 小時</h3>
+          <div class="booking-meta">
+            <span>重新查 SFO、Yosemite、Vegas、Grand Canyon、Page、Tahoe 天氣。</span>
+            <span>大峽谷 / Page 注意乾燥強風與火險；若 Yosemite 或 Tahoe 出現降雪 / 強風預報，調整路線與衣物。</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="daily-prep">
+      <div class="section-title">
+        <h2>沙盤推演</h2>
+        <span>每天怎麼穿、帶什麼、哪裡會卡</span>
+      </div>
+      <div class="booking-grid">
+        <article class="booking-card">
+          <h3>05/14 Thu. 抵達 SFO</h3>
+          <div class="booking-meta">
+            <span>天氣：SFO 約 19/13°C，下午有風，剛下機體感會偏涼。</span>
+            <span>穿搭：飛機長褲 + 短袖/薄長袖 + 薄外套；外套放隨身，不放托運箱。</span>
+            <span>帶什麼：護照、ESTA、BR18、Enterprise、信用卡、駕照、手機充電線、少量現金。</span>
+            <span>推演：16:10 抵達但租車寫 16:00，時間很緊；先確認取車 grace period，晚餐選不用硬卡時間的店。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/15 Fri. UCSF / RV / Yosemite</h3>
+          <div class="booking-meta">
+            <span>天氣：灣區約 21/12°C，Yosemite Valley 約 26/8°C，晚上會明顯變冷。</span>
+            <span>穿搭：白天畢業典禮輕便正式；傍晚開山路前換舒適鞋，外套放車內可拿處。</span>
+            <span>帶什麼：水、冰塊、保冷袋、早餐、車上零食、簡單晚餐、紙巾、垃圾袋、濕紙巾、酒精、電解質。</span>
+            <span>推演：15:30 取 RV、16:00 還車接很緊；超市採買不要逛太久，天黑前抵達營地最好。確認 RV 暖氣、被子、電源與 hookup。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/16 Sat. Yosemite</h3>
+          <div class="booking-meta">
+            <span>天氣：Yosemite 約 23/9°C；瀑布水量高，步道可能濕滑。</span>
+            <span>穿搭：排汗短袖 + 登山褲/運動褲 + 健行鞋；早晚加 fleece 或薄羽絨，外層防水防風。</span>
+            <span>帶什麼：水壺、零食、防曬、帽子、太陽眼鏡、備用襪、備用衣、毛巾。</span>
+            <span>推演：園區內可搭 shuttle；靠近 Bridalveil Fall / Vernal Fall 可能被水氣噴濕，乾衣放 RV，不要整天穿濕襪。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/17 Sun. Yosemite / 回 Berkeley</h3>
+          <div class="booking-meta">
+            <span>天氣：Yosemite 約 23/7°C，晚上回灣區約 22/12°C；回程會冷且疲勞感上來。</span>
+            <span>穿搭：白天同 Yosemite；回程車上準備乾衣、薄外套、舒服鞋襪。</span>
+            <span>帶什麼：車上水、電解質、簡單晚餐/零食、垃圾袋、行動電源。</span>
+            <span>推演：不要把行程排到太晚；回 Berkeley 前先整理 RV 垃圾與行李，隔天早上要去 Richmond 還車。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/18 Mon. Berkeley 畢業典禮</h3>
+          <div class="booking-meta">
+            <span>天氣：灣區約 22/12°C，白天舒適，晚上 Emeryville 靠海轉涼。</span>
+            <span>穿搭：透氣正式/半正式 + 好走的鞋；晚餐加薄外套。</span>
+            <span>帶什麼：典禮資訊、手機電量、相機、薄外套、水。</span>
+            <span>推演：早上先還 RV，再接 UC Berkeley 畢業典禮；校園走路多，不建議只穿硬底正式鞋。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/19 Tue. 舊金山</h3>
+          <div class="booking-meta">
+            <span>天氣：舊金山約 21/13°C，晴朗但海風明顯，金門大橋會更冷。</span>
+            <span>穿搭：長褲 + 短袖/薄長袖 + 風衣；不要只穿短袖跑海邊。</span>
+            <span>帶什麼：哈蘇相機、電池、記憶卡、鏡頭布、行動電源、薄外套。</span>
+            <span>推演：Waymo 移動可少帶東西，但相機不要留車上；Pier 39 / 藝術宮 / 金門大橋都要預留風大拍照時間。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/20 Wed. 飛 Las Vegas</h3>
+          <div class="booking-meta">
+            <span>天氣：SFO 涼，Las Vegas 約 35/22°C，室外熱、室內冷氣強。</span>
+            <span>穿搭：SFO 用薄外套，抵達 Vegas 換透氣短袖；Peter Luger 穿稍正式但不要太厚。</span>
+            <span>帶什麼：UA2449 資料、證件、carry on、行動電源、空水瓶，抵達後補水。</span>
+            <span>推演：上課後去機場，提早 1-2 小時；16:00 check in、18:00 晚餐，時間不鬆，行李先處理好。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/21 Thu. Vegas - Grand Canyon</h3>
+          <div class="booking-meta">
+            <span>天氣：Vegas 約 36/20°C，大峽谷約 26/6°C；同一天從沙漠熱切到高海拔冷。</span>
+            <span>穿搭：車程穿透氣衣；大峽谷傍晚加外套或薄羽絨。</span>
+            <span>帶什麼：每人 1-1.5L 水、電解質、零食、防曬、墨鏡、外套、直升機資料。</span>
+            <span>推演：08:00 取車後是 5-6 小時長途；先加油補水。直升機若搭乘，提前確認體重規則、報到時間、物品限制與暈機藥。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/22 Fri. Grand Canyon / Page / Antelope</h3>
+          <div class="booking-meta">
+            <span>天氣：Grand Canyon 約 23/3°C，Page 約 31/16°C；清晨冷、午後曬。</span>
+            <span>穿搭：早上厚外套；Page / 羚羊谷改透氣衣物，褲子或外套要有口袋。</span>
+            <span>帶什麼：水、手機、相機、防曬、帽子；羚羊谷不要帶包包、腳架、自拍棒、錄影設備。</span>
+            <span>推演：馬蹄灣曝曬，15:20 羚羊谷要提前 40 分鐘 check in；Page / Navajo tour 時區與報到地點出發前再確認。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/23 Sat. 回 Las Vegas</h3>
+          <div class="booking-meta">
+            <span>天氣：Page 約 29/14°C 且有風，Las Vegas 約 36/19°C，乾熱，下午拍照會很曬。</span>
+            <span>穿搭：透氣短袖、短褲/輕薄長褲、帽子、太陽眼鏡；室內備薄外套。</span>
+            <span>帶什麼：水、電解質、防曬、購物袋、行李整理空間。</span>
+            <span>推演：Page / 大峽谷區域回 Vegas 路長；Outlet、Welcome Sign 不要硬卡正中午。Horseshoe 未付款，resort fee / deposit 要準備。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/24 Sun. 還車 / Sphere / 回 SFO</h3>
+          <div class="booking-meta">
+            <span>天氣：05/24 預報出發前再查；前一日 Vegas 約 36/19°C，晚上回 SFO 會涼。</span>
+            <span>穿搭：白天透氣衣 + 舒適鞋；隨身放薄外套給飛機和 SFO 夜晚。</span>
+            <span>帶什麼：Mon Ami Gabi 訂位、Sphere 票、Southwest WN365、Enterprise SFO 資料、少量隨身物。</span>
+            <span>推演：08:00 還車，10:30 早午餐，14:00 Sphere。Sphere 不能帶水和後背包，進場前先喝水。20:50 飛 SFO 後 23:00 取車，確認延誤處理。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/25 Mon. Lake Tahoe</h3>
+          <div class="booking-meta">
+            <span>天氣：約 18/2°C，湖邊風冷，夜晚接近冰點。</span>
+            <span>穿搭：短袖/薄長袖 + fleece + 防風外套；晚間加保暖層。</span>
+            <span>帶什麼：泳衣、快乾毛巾、防滑拖鞋、乾衣物、防曬、水。</span>
+            <span>推演：水上活動先看水溫、風速、營運狀態；不要用 Vegas 的穿法去 Tahoe。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/26 Tue. Tahoe / 晚上回 SFO</h3>
+          <div class="booking-meta">
+            <span>天氣：Tahoe 05/25 最新預報約 18/2°C；05/26 出發前 48 小時再查，入夜仍偏冷。</span>
+            <span>穿搭：白天分層，晚上防風外套；回程車上穿舒服鞋襪。</span>
+            <span>帶什麼：車充、行動電源、零食、水、外套、要還車的文件。</span>
+            <span>推演：晚上約 22:30 到 SFO、23:00 還車，且 BR17 是 05/27 01:15 起飛；這其實是 05/26 深夜就要進機場，不能當成 05/27 白天行程。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/27 Wed. BR17 返台</h3>
+          <div class="booking-meta">
+            <span>天氣：SFO 深夜偏涼；上飛機後長程飛行 13 小時 25 分。</span>
+            <span>穿搭：長褲、舒服上衣、薄外套；怕腫可穿壓力襪。</span>
+            <span>帶什麼：護照、BR17、充電線、行動電源、常用藥、眼藥水、空水瓶。</span>
+            <span>推演：05/27 01:15 起飛，05/28 05:40 抵達 TPE；登機前把 05/28-06/05 延伸行程衝突確認清楚。</span>
+          </div>
+        </article>
+        <article class="booking-card">
+          <h3>05/28-06/05 延伸段（待確認）</h3>
+          <div class="booking-meta">
+            <span>狀態：目前與 BR17 返台機票衝突，先不要把 Napa / Monterey / Californios 當成確定行程。</span>
+            <span>若保留：Napa 白天防曬、晚上外套；Monterey 海邊風冷，風衣必帶。</span>
+            <span>帶什麼：先等是否改票/不同成員行程確定，再補住宿、餐廳、交通與衣物。</span>
+            <span>推演：如果不改票，05/28 清晨已抵達桃園，後面美國行程應在 HTML 標為取消或另屬他人。</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="timeline">
+      <div class="section-title">
+        <h2>每日行程</h2>
+        <span>點日期快速跳轉</span>
+      </div>
+
+      <div class="date-rail" aria-label="日期導覽">
+        <a class="date-chip" href="#d0514" data-date="2026-05-14"><strong>05/14</strong><span>Thu</span></a>
+        <a class="date-chip" href="#d0515" data-date="2026-05-15"><strong>05/15</strong><span>Fri</span></a>
+        <a class="date-chip" href="#d0516" data-date="2026-05-16"><strong>05/16</strong><span>Sat</span></a>
+        <a class="date-chip" href="#d0517" data-date="2026-05-17"><strong>05/17</strong><span>Sun</span></a>
+        <a class="date-chip" href="#d0518" data-date="2026-05-18"><strong>05/18</strong><span>Mon</span></a>
+        <a class="date-chip" href="#d0519" data-date="2026-05-19"><strong>05/19</strong><span>Tue</span></a>
+        <a class="date-chip" href="#d0520" data-date="2026-05-20"><strong>05/20</strong><span>Wed</span></a>
+        <a class="date-chip" href="#d0521" data-date="2026-05-21"><strong>05/21</strong><span>Thu</span></a>
+        <a class="date-chip" href="#d0522" data-date="2026-05-22"><strong>05/22</strong><span>Fri</span></a>
+        <a class="date-chip" href="#d0523" data-date="2026-05-23"><strong>05/23</strong><span>Sat</span></a>
+        <a class="date-chip" href="#d0524" data-date="2026-05-24"><strong>05/24</strong><span>Sun</span></a>
+        <a class="date-chip" href="#d0525" data-date="2026-05-25"><strong>05/25</strong><span>Mon</span></a>
+        <a class="date-chip" href="#d0526" data-date="2026-05-26"><strong>05/26</strong><span>Tue</span></a>
+        <a class="date-chip" href="#d0527" data-date="2026-05-27"><strong>05/27</strong><span>Wed</span></a>
+        <a class="date-chip is-conflict" href="#d0528" data-date="2026-05-28"><strong>05/28</strong><span>待確認</span></a>
+        <a class="date-chip is-conflict" href="#d0529" data-date="2026-05-29"><strong>05/29</strong><span>待確認</span></a>
+        <a class="date-chip is-conflict" href="#d0530" data-date="2026-05-30"><strong>05/30</strong><span>待確認</span></a>
+        <a class="date-chip is-conflict" href="#d0531" data-date="2026-05-31"><strong>05/31</strong><span>待確認</span></a>
+        <a class="date-chip is-conflict" href="#d0601" data-date="2026-06-01"><strong>06/01</strong><span>待確認</span></a>
+        <a class="date-chip is-conflict" href="#d0602" data-date="2026-06-02"><strong>06/02</strong><span>待確認</span></a>
+        <a class="date-chip is-conflict" href="#d0603" data-date="2026-06-03"><strong>06/03</strong><span>待確認</span></a>
+        <a class="date-chip is-conflict" href="#d0604" data-date="2026-06-04"><strong>06/04</strong><span>待確認</span></a>
+        <a class="date-chip is-conflict" href="#d0605" data-date="2026-06-05"><strong>06/05</strong><span>待確認</span></a>
+      </div>
+
+      <details class="day-card" id="d0514" data-date="2026-05-14" open>
+        <summary>
+          <div class="date-box">05/14<span>Thu</span></div>
+          <div class="day-heading">
+            <h3>長榮 BR18 抵達 SFO</h3>
+            <p>TPE 19:40 起飛，SFO 16:10 抵達，Enterprise 取車</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>台灣 19:40</time><div><strong>長榮 BR18：TPE 第二航廈 - SFO 國際航廈</strong><p>Booking Ref：已遮罩。Ticket Number：已遮罩。經濟艙，免費託運 2 件各 23 公斤，波音 777-300ER，飛行 11 小時 30 分，有餐點。</p><span class="tag booked">已訂</span></div></li>
+            <li class="event"><time>16:00</time><div><strong>Enterprise 租車</strong><p>信用卡付款。</p><span class="tag booked">已安排</span></div></li>
+            <li class="event"><time>美西 16:10</time><div><strong>抵達 SFO 國際航廈</strong><p>長榮 TPE 聯絡電話：+886-2-2501-1999。</p></div></li>
+            <li class="event"><time>晚餐</time><div><strong>待安排</strong><p>SFO / Berkeley 附近，建議選可彈性取消的餐廳。</p><span class="tag todo">待補</span></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0515" data-date="2026-05-15">
+        <summary>
+          <div class="date-box">05/15<span>Fri</span></div>
+          <div class="day-heading">
+            <h3>UCSF 畢業典禮 / 優勝美地</h3>
+            <p>取露營車、還 Enterprise、前往 Indian Flat RV Park</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>白天</time><div><strong>UCSF 畢業典禮</strong><p>時間與動線待補。</p></div></li>
+            <li class="event"><time>15:30</time><div><strong>Richmond 取露營車</strong><p>精確地址已遮罩，請以私有預約憑證為準。</p></div></li>
+            <li class="event"><time>16:00</time><div><strong>Enterprise 還車</strong><p>信用卡付款。</p></div></li>
+            <li class="event"><time>傍晚</time><div><strong>前往 Indian Flat RV Park</strong><p>出發時或中途逛超市。</p><span class="tag booked">營地已安排</span></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0516" data-date="2026-05-16">
+        <summary>
+          <div class="date-box">05/16<span>Sat</span></div>
+          <div class="day-heading">
+            <h3>優勝美地</h3>
+            <p>園區內可搭 shuttle bus</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>全天</time><div><strong>優勝美地園區活動</strong><p>五月瀑布水量大，建議帶防水外套與備用衣物。</p><span class="tag todo">路況待確認</span></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0517" data-date="2026-05-17">
+        <summary>
+          <div class="date-box">05/17<span>Sun</span></div>
+          <div class="day-heading">
+            <h3>優勝美地 / 回 Berkeley</h3>
+            <p>白天園區，晚上返回灣區</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>白天</time><div><strong>優勝美地</strong><p>保留回程體力與加油時間。</p></div></li>
+            <li class="event"><time>晚上</time><div><strong>回 Berkeley</strong><p>隔天早上需去 Richmond 還露營車。</p></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0518" data-date="2026-05-18">
+        <summary>
+          <div class="date-box">05/18<span>Mon</span></div>
+          <div class="day-heading">
+            <h3>還露營車 / UC Berkeley</h3>
+            <p>畢業典禮、逛校園、港點晚餐</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>早上</time><div><strong>Richmond 還露營車</strong><p>精確地址已遮罩，請以私有預約憑證為準。</p></div></li>
+            <li class="event"><time>白天</time><div><strong>UC Berkeley 畢業典禮 / 逛校園</strong><p>校園停車與集合點待補。</p></div></li>
+            <li class="event"><time>19:15</time><div><strong>Hong Kong East Ocean Seafood Restaurant</strong><p>Emeryville；餐廳地址公開版已簡化。</p><span class="tag booked">已訂位</span></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0519" data-date="2026-05-19">
+        <summary>
+          <div class="date-box">05/19<span>Tue</span></div>
+          <div class="day-heading">
+            <h3>舊金山</h3>
+            <p>Waymo、金門大橋、Pier 39、藝術宮、哈蘇相機</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>全天</time><div><strong>舊金山市區</strong><p>金門大橋、漁人碼頭 Pier 39、藝術宮。</p><span class="tag">Waymo</span></div></li>
+            <li class="event"><time>用餐</time><div><strong>Tacos / 晚餐待安排</strong><p>午餐或晚餐可安排 tacos。</p><span class="tag todo">待補</span></div></li>
+            <li class="event"><time>相機</time><div><strong>哈蘇相機租借</strong><p>費用明細已遮罩，分攤方式待確認。</p></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0520" data-date="2026-05-20">
+        <summary>
+          <div class="date-box">05/20<span>Wed</span></div>
+          <div class="day-heading">
+            <h3>上課 / 飛 Las Vegas</h3>
+            <p>UA2449、Caesars Palace、Peter Luger</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>白天</time><div><strong>上課</strong></div></li>
+            <li class="event"><time>14:03</time><div><strong>SFO - LAS，United UA2449</strong><p>15:53 抵達 LAS。提早 1-2 小時到機場。含個人物品 + carry on。</p><span class="tag booked">已訂</span></div></li>
+            <li class="event"><time>16:00</time><div><strong>Caesars Palace check in</strong><p>Las Vegas Strip；精確住宿地址已遮罩。</p></div></li>
+            <li class="event"><time>18:00</time><div><strong>Peter Luger Steak House</strong><p>Caesars Palace Dr, Las Vegas, NV 89109</p><span class="tag booked">已訂位</span></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0521" data-date="2026-05-21">
+        <summary>
+          <div class="date-box">05/21<span>Thu</span></div>
+          <div class="day-heading">
+            <h3>取車 / 大峽谷</h3>
+            <p>Enterprise 08:00，開車 5-6 小時，Tusayan 住宿</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>08:00</time><div><strong>Enterprise 取車</strong><p>Planet Hollywood Las Vegas Hotel, 3667 S Las Vegas Blvd</p><span class="tag todo">unpaid</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Planet%20Hollywood%20Las%20Vegas%20Hotel%203667%20S%20Las%20Vegas%20Blvd" target="_blank" rel="noreferrer">開啟地圖</a></div></li>
+            <li class="event"><time>白天</time><div><strong>開車去大峽谷</strong><p>約 5-6 小時。直升機待補預約資訊。</p><span class="tag todo">直升機待補</span></div></li>
+            <li class="event"><time>16:00</time><div><strong>Grand Canyon Hotel & Suites check in</strong><p>Tusayan / Grand Canyon Village 周邊；精確住宿地址已遮罩。含早餐。</p><span class="tag paid">已付款</span></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0522" data-date="2026-05-22">
+        <summary>
+          <div class="date-box">05/22<span>Fri</span></div>
+          <div class="day-heading">
+            <h3>大峽谷 / 馬蹄灣 / 羚羊谷</h3>
+            <p>15:20 Antelope Canyon Navajo Tours</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>白天</time><div><strong>大峽谷、馬蹄灣</strong><p>注意日曬與補水。</p></div></li>
+            <li class="event"><time>14:40</time><div><strong>羚羊谷 check in</strong><p>15:20 tour，需提早 40 分鐘。不能帶包包；只能帶水、手機、相機。不可帶腳架、自拍棒，不可錄影。</p><span class="tag paid">已付款</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Highway%2098%20Milepost%20299%20Page%20AZ%2086040" target="_blank" rel="noreferrer">開啟地圖</a></div></li>
+            <li class="event"><time>15:00+</time><div><strong>Wingate by Wyndham Page Lake Powell</strong><p>Page, AZ；精確住宿地址已遮罩。15:00 check in / 11:00 check out。</p><span class="tag paid">已付款</span></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0523" data-date="2026-05-23">
+        <summary>
+          <div class="date-box">05/23<span>Sat</span></div>
+          <div class="day-heading">
+            <h3>回 Las Vegas</h3>
+            <p>Outlet、Welcome Sign、Horseshoe</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>白天</time><div><strong>回 Las Vegas</strong><p>順路 Outlet 與 Welcome to Fabulous Las Vegas Sign 拍照。</p></div></li>
+            <li class="event"><time>16:00</time><div><strong>Horseshoe Las Vegas check in</strong><p>Las Vegas Strip；精確住宿地址已遮罩。付款狀態待確認。</p><span class="tag todo">resort fee 待確認</span></div></li>
+            <li class="event"><time>晚餐</time><div><strong>待安排</strong><p>建議靠近 Strip 或飯店，避免移動太累。</p><span class="tag todo">待補</span></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0524" data-date="2026-05-24">
+        <summary>
+          <div class="date-box">05/24<span>Sun</span></div>
+          <div class="day-heading">
+            <h3>還車 / Sphere / 回 SFO</h3>
+            <p>Mon Ami Gabi、Sphere、Southwest WN365、SFO 取車</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>08:00</time><div><strong>Enterprise 還車</strong><p>Planet Hollywood Las Vegas Hotel。</p></div></li>
+            <li class="event"><time>10:30</time><div><strong>Mon Ami Gabi 早午餐</strong><p>Las Vegas Strip；餐廳地址公開版已簡化。</p><span class="tag booked">已訂位</span></div></li>
+            <li class="event"><time>14:00</time><div><strong>Sphere 電影</strong><p>約 80 分鐘。不能帶水、不能帶後背包。票可加入手機錢包。</p><span class="tag paid">已付款</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=255%20Sands%20Ave%20Las%20Vegas%20NV%2089169" target="_blank" rel="noreferrer">開啟地圖</a></div></li>
+            <li class="event"><time>晚餐</time><div><strong>待安排</strong><p>需配合 20:50 LAS - SFO 航班。</p><span class="tag todo">待補</span></div></li>
+            <li class="event"><time>20:50</time><div><strong>LAS - SFO，Southwest WN365</strong><p>22:30 抵達 SFO。提早 1-2 小時到機場。含個人物品 + carry on。</p><span class="tag booked">已訂</span></div></li>
+            <li class="event"><time>23:00</time><div><strong>SFO Enterprise 取車</strong><p>機場直接取車，回 Berkeley 家裡。</p><span class="tag todo">晚間取車待確認</span></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0525" data-date="2026-05-25">
+        <summary>
+          <div class="date-box">05/25<span>Mon</span></div>
+          <div class="day-heading">
+            <h3>Lake Tahoe</h3>
+            <p>開車約 4 小時，Airbnb check in</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>白天</time><div><strong>出發 Lake Tahoe</strong><p>約 4 小時。水上活動待安排。</p><span class="tag todo">活動待補</span></div></li>
+            <li class="event"><time>16:00</time><div><strong>Airbnb check in</strong><p>South Lake Tahoe；精確住宿地址已遮罩。付款狀態：已安排。</p><span class="tag paid">已安排</span></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0526" data-date="2026-05-26">
+        <summary>
+          <div class="date-box">05/26<span>Tue</span></div>
+          <div class="day-heading">
+            <h3>Lake Tahoe / 回 SFO</h3>
+            <p>晚上 22:30 抵達 SFO，23:00 還車</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>白天</time><div><strong>Lake Tahoe</strong><p>安排湖邊或水上活動。</p></div></li>
+            <li class="event"><time>晚上</time><div><strong>前往 SFO</strong><p>約 22:30 抵達，23:00 還車。部分成員回 Berkeley，姓名已遮罩。</p></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0527" data-date="2026-05-27">
+        <summary>
+          <div class="date-box">05/27<span>Wed</span></div>
+          <div class="day-heading">
+            <h3>長榮 BR17 返台</h3>
+            <p>SFO 01:15 起飛，05/28 05:40 抵達 TPE</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body">
+          <ul class="event-list">
+            <li class="event"><time>01:15</time><div><strong>長榮 BR17：SFO 國際航廈 - TPE 第二航廈</strong><p>Booking Ref：已遮罩。Ticket Number：已遮罩。經濟艙，免費託運 2 件各 23 公斤，波音 777-300ER，飛行 13 小時 25 分，有餐點。</p><span class="tag booked">已訂</span></div></li>
+            <li class="event" data-date="2026-05-28" data-time="05:40"><time>05/28 05:40</time><div><strong>抵達桃園國際機場</strong><p>長榮 SFO 聯絡電話：1-800-695-1188 / +1-650-579-1818。</p></div></li>
+            <li class="event"><time>提醒</time><div><strong>後續行程衝突</strong><p>05/28-06/05 的 Napa、Monterey、Final Presentation 與此返台機票衝突，需確認是否保留、改票或屬於不同成員。</p><span class="tag todo">待確認</span></div></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day-card" id="d0528" data-date="2026-05-28">
+        <summary>
+          <div class="date-box">05/28<span>Thu</span></div>
+          <div class="day-heading">
+            <h3>Napa（待確認）</h3>
+            <p>與 05/27 BR17 返台航班衝突</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body"><ul class="event-list"><li class="event"><time>全天</time><div><strong>Napa / 酒莊城堡</strong><p>住宿待安排。此日與已確認返台機票衝突。</p><span class="tag todo">待確認</span></div></li></ul></div>
+      </details>
+
+      <details class="day-card" id="d0529" data-date="2026-05-29">
+        <summary>
+          <div class="date-box">05/29<span>Fri</span></div>
+          <div class="day-heading">
+            <h3>Napa（待確認）</h3>
+            <p>與 05/27 BR17 返台航班衝突</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body"><ul class="event-list"><li class="event"><time>全天</time><div><strong>Napa</strong><p>餐廳、酒莊與住宿待補。此日與已確認返台機票衝突。</p><span class="tag todo">待確認</span></div></li></ul></div>
+      </details>
+
+      <details class="day-card" id="d0530" data-date="2026-05-30">
+        <summary>
+          <div class="date-box">05/30<span>Sat</span></div>
+          <div class="day-heading">
+            <h3>南灣（待確認）</h3>
+            <p>Apple Park；與返台航班衝突</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body"><ul class="event-list"><li class="event"><time>全天</time><div><strong>南灣 / Apple Park</strong><p>周邊行程與用餐待補。此日與已確認返台機票衝突。</p><span class="tag todo">待確認</span></div></li></ul></div>
+      </details>
+
+      <details class="day-card" id="d0531" data-date="2026-05-31">
+        <summary>
+          <div class="date-box">05/31<span>Sun</span></div>
+          <div class="day-heading">
+            <h3>Monterey（待確認）</h3>
+            <p>與 05/27 BR17 返台航班衝突</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body"><ul class="event-list"><li class="event"><time>全天</time><div><strong>Monterey</strong><p>住宿、海邊景點與餐廳待補。此日與已確認返台機票衝突。</p><span class="tag todo">待確認</span></div></li></ul></div>
+      </details>
+
+      <details class="day-card" id="d0601" data-date="2026-06-01">
+        <summary>
+          <div class="date-box">06/01<span>Mon</span></div>
+          <div class="day-heading">
+            <h3>Monterey（待確認）</h3>
+            <p>與 05/27 BR17 返台航班衝突</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body"><ul class="event-list"><li class="event"><time>全天</time><div><strong>Monterey</strong><p>景點與回程動線待補。此日與已確認返台機票衝突。</p><span class="tag todo">待確認</span></div></li></ul></div>
+      </details>
+
+      <details class="day-card" id="d0602" data-date="2026-06-02">
+        <summary>
+          <div class="date-box">06/02<span>Tue</span></div>
+          <div class="day-heading">
+            <h3>空白日（待確認）</h3>
+            <p>與 05/27 BR17 返台航班衝突</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body"><ul class="event-list"><li class="event"><time>全天</time><div><strong>待安排</strong><p>可做緩衝、灣區、Monterey 延伸或休息。此日與已確認返台機票衝突。</p><span class="tag todo">待確認</span></div></li></ul></div>
+      </details>
+
+      <details class="day-card" id="d0603" data-date="2026-06-03">
+        <summary>
+          <div class="date-box">06/03<span>Wed</span></div>
+          <div class="day-heading">
+            <h3>上課（待確認）</h3>
+            <p>與 05/27 BR17 返台航班衝突</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body"><ul class="event-list"><li class="event"><time>白天</time><div><strong>上課</strong><p>此日與已確認返台機票衝突。</p><span class="tag todo">待確認</span></div></li></ul></div>
+      </details>
+
+      <details class="day-card" id="d0604" data-date="2026-06-04">
+        <summary>
+          <div class="date-box">06/04<span>Thu</span></div>
+          <div class="day-heading">
+            <h3>工作 / Californios（待確認）</h3>
+            <p>與 05/27 BR17 返台航班衝突</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body"><ul class="event-list"><li class="event"><time>白天</time><div><strong>工作</strong><p>此日與已確認返台機票衝突。</p><span class="tag todo">待確認</span></div></li><li class="event"><time>晚上</time><div><strong>Californios</strong><p>訂位時間與地址待補。此日與已確認返台機票衝突。</p><span class="tag todo">待確認</span></div></li></ul></div>
+      </details>
+
+      <details class="day-card" id="d0605" data-date="2026-06-05">
+        <summary>
+          <div class="date-box">06/05<span>Fri</span></div>
+          <div class="day-heading">
+            <h3>Final Presentation / SFO（待確認）</h3>
+            <p>與 05/27 BR17 返台航班衝突</p>
+          </div>
+          <span class="chevron">⌄</span>
+        </summary>
+        <div class="day-body"><ul class="event-list"><li class="event"><time>白天</time><div><strong>Final Presentation</strong><p>此日與已確認返台機票衝突。</p><span class="tag todo">待確認</span></div></li><li class="event"><time>晚上</time><div><strong>去 SFO</strong><p>航班或送機時間待補。此日與已確認返台機票衝突。</p><span class="tag todo">待確認</span></div></li></ul></div>
+      </details>
+    </section>
+
+    <section class="section" id="bookings">
+      <div class="section-title">
+        <h2>重要預約</h2>
+        <span>國際機票與付款狀態</span>
+      </div>
+      <div class="booking-grid">
+        <article class="booking-card"><h3>05/14 長榮 BR18</h3><div class="booking-meta"><span>19:40 TPE 第二航廈 - 16:10 SFO 國際航廈</span><span>Booking Ref / Ticket Number 已遮罩；行李 2 件各 23kg</span></div></article>
+        <article class="booking-card"><h3>05/15 露營車</h3><div class="booking-meta"><span>Richmond 15:30 取車</span><span>精確地址已遮罩</span></div></article>
+        <article class="booking-card"><h3>05/15-05/17 Indian Flat RV Park</h3><div class="booking-meta"><span>優勝美地 RV site</span><span>營地 check in 規則待確認</span></div></article>
+        <article class="booking-card"><h3>05/20 United UA2449</h3><div class="booking-meta"><span>14:03 SFO - 15:53 LAS</span><span>個人物品 + carry on</span></div></article>
+        <article class="booking-card"><h3>05/20 Caesars Palace</h3><div class="booking-meta"><span>16:00 check in / 11:00 check out</span><span>Resort fee 待確認</span></div></article>
+        <article class="booking-card"><h3>05/21 Grand Canyon Hotel & Suites</h3><div class="booking-meta"><span>Tusayan / Grand Canyon Village 周邊</span><span>含早餐</span></div></article>
+        <article class="booking-card"><h3>05/22 羚羊谷</h3><div class="booking-meta"><span>15:20 Antelope Canyon Navajo Tours</span><span>提前 40 分鐘 check in</span></div></article>
+        <article class="booking-card"><h3>05/23 Horseshoe Las Vegas</h3><div class="booking-meta"><span>付款狀態待確認</span><span>押金 / resort fee 金額已遮罩</span></div></article>
+        <article class="booking-card"><h3>05/24 Sphere</h3><div class="booking-meta"><span>14:00，約 80 分鐘</span><span>票券狀態請看私有憑證</span></div></article>
+        <article class="booking-card"><h3>05/27 長榮 BR17</h3><div class="booking-meta"><span>01:15 SFO 國際航廈 - 05/28 05:40 TPE 第二航廈</span><span>Booking Ref / Ticket Number 已遮罩；行李 2 件各 23kg</span></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="todo">
+      <div class="section-title">
+        <h2>待辦清單</h2>
+        <span>勾選狀態會留在這台手機</span>
+      </div>
+      <div class="list-grid">
+        <article class="check-card">
+          <h3>高優先</h3>
+          <ul class="check-list">
+            <li><label><input type="checkbox" data-key="todo-dinner-0514"><span>確認 05/14 抵達 SFO 後晚餐</span></label></li>
+            <li><label><input type="checkbox" data-key="todo-yosemite-rv"><span>確認 Indian Flat RV Park check in、晚到、hookup、車位尺寸</span></label></li>
+            <li><label><input type="checkbox" data-key="todo-yosemite-rules"><span>確認優勝美地路況、停車、shuttle、入園限制</span></label></li>
+            <li><label><input type="checkbox" data-key="todo-helicopter"><span>預約或確認大峽谷直升機</span></label></li>
+            <li><label><input type="checkbox" data-key="todo-horseshoe-fee"><span>確認 Horseshoe resort fee、deposit、付款時間</span></label></li>
+            <li><label><input type="checkbox" data-key="todo-return-conflict"><span>確認 05/27 BR17 返台與 05/28-06/05 延伸行程的衝突</span></label></li>
+            <li><label><input type="checkbox" data-key="todo-napa-lodging"><span>安排 Napa 住宿</span></label></li>
+          </ul>
+        </article>
+        <article class="check-card">
+          <h3>出發前</h3>
+          <ul class="check-list">
+            <li><label><input type="checkbox" data-key="prep-passport"><span>護照、ESTA、旅遊保險</span></label></li>
+            <li><label><input type="checkbox" data-key="prep-cards"><span>信用卡 / debit card / 駕照</span></label></li>
+            <li><label><input type="checkbox" data-key="prep-eva"><span>確認長榮 BR18 / BR17 座位、線上報到、行李與機票資料</span></label></li>
+            <li><label><input type="checkbox" data-key="prep-offline-map"><span>下載灣區、優勝美地、Vegas、大峽谷、Page、Tahoe 離線地圖</span></label></li>
+            <li><label><input type="checkbox" data-key="prep-tickets"><span>航班、飯店、租車、羚羊谷、Sphere 票券加入手機</span></label></li>
+            <li><label><input type="checkbox" data-key="prep-weather"><span>出發前檢查天氣並調整衣物</span></label></li>
+            <li><label><input type="checkbox" data-key="prep-medicine"><span>藥品、防曬、水壺、行動電源、相機</span></label></li>
+          </ul>
+        </article>
+        <article class="check-card">
+          <h3>出發前 48 小時</h3>
+          <ul class="check-list">
+            <li><label><input type="checkbox" data-key="check-eva-online"><span>長榮 BR18 / BR17 線上報到、座位、行李</span></label></li>
+            <li><label><input type="checkbox" data-key="check-sfo-car"><span>Enterprise SFO 05/14 取車 grace period / 延誤處理</span></label></li>
+            <li><label><input type="checkbox" data-key="check-rv"><span>露營車取車、保險、油料、里程、清潔規定</span></label></li>
+            <li><label><input type="checkbox" data-key="check-yosemite"><span>Yosemite 官方路況、道路封閉、營地與入園費</span></label></li>
+            <li><label><input type="checkbox" data-key="check-domestic-flights"><span>United UA2449 與 Southwest WN365 航班狀態</span></label></li>
+            <li><label><input type="checkbox" data-key="check-helicopter"><span>大峽谷直升機是否預約完成</span></label></li>
+            <li><label><input type="checkbox" data-key="check-antelope"><span>羚羊谷報到時間、物品限制、時區</span></label></li>
+            <li><label><input type="checkbox" data-key="check-sphere"><span>Sphere 票券、包包與飲水限制</span></label></li>
+            <li><label><input type="checkbox" data-key="check-tahoe-weather"><span>Tahoe 水上活動營業狀態與天氣</span></label></li>
+            <li><label><input type="checkbox" data-key="check-extension"><span>05/28-06/05 延伸行程是否取消、改票或屬於不同成員</span></label></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="budget">
+      <div class="section-title">
+        <h2>費用</h2>
+        <span>公開版已遮罩</span>
+      </div>
+      <div class="budget-grid">
+        <div class="budget-card"><span>費用明細</span><strong>已遮罩</strong></div>
+        <div class="budget-card"><span>分攤金額</span><strong>已遮罩</strong></div>
+        <div class="budget-card"><span>付款狀態</span><strong>請看私有表格</strong></div>
+        <div class="budget-card"><span>待補項目</span><strong>見待辦清單</strong></div>
+      </div>
+      <p class="footer-note">公開版不顯示總費用、每人分攤、票券價格、租車費與住宿費。請使用私有費用表結帳。</p>
+    </section>
+
+    <section class="section" id="packing">
+      <div class="section-title">
+        <h2>行李衣物</h2>
+        <span>洋蔥式穿搭</span>
+      </div>
+      <div class="list-grid">
+        <article class="packing-card">
+          <h3>依目前清單再補</h3>
+          <ul>
+            <li>鞋子：健行鞋/抓地慢跑鞋 1 雙、好走休閒鞋 1 雙、拖鞋/涼鞋 1 雙</li>
+            <li>襪子：健行厚襪 3-4 雙、一般襪 5-7 雙；Yosemite 另放備用襪在車上</li>
+            <li>泳具：蛙鏡、泳衣、快乾毛巾、防滑拖鞋；泳帽可不帶，除非住宿泳池規定</li>
+            <li>怕冷加強：毛帽/保暖帽、薄手套、圍巾或 neck gaiter、暖暖包 2-4 片</li>
+            <li>乾燥防曬：高係數防曬、護唇膏、保濕乳液、人工淚液/眼藥水</li>
+            <li>長途移動：頸枕、眼罩、耳塞、壓力襪、常用藥、暈車/暈機藥</li>
+          </ul>
+        </article>
+        <article class="packing-card">
+          <h3>衣物</h3>
+          <ul>
+            <li>排汗短袖 5-6 件、薄長袖 2 件</li>
+            <li>Fleece 或保暖中層、防風防水外套</li>
+            <li>輕便羽絨或可壓縮厚外套</li>
+            <li>運動長褲 / 登山褲 2-3 條、短褲 1 條</li>
+            <li>遮陽帽、毛帽、太陽眼鏡、健行襪</li>
+          </ul>
+        </article>
+        <article class="packing-card">
+          <h3>鞋與用品</h3>
+          <ul>
+            <li>健行鞋或抓地力好的慢跑鞋</li>
+            <li>舒適平底鞋、拖鞋</li>
+            <li>防曬、護唇膏、保濕乳液</li>
+            <li>常備藥、止痛藥、暈車藥、OK 繃</li>
+            <li>水壺、濕紙巾、行動電源、長充電線</li>
+          </ul>
+        </article>
+        <article class="packing-card">
+          <h3>羚羊谷</h3>
+          <ul>
+            <li>不能帶任何包包，包含腰包</li>
+            <li>只能帶水、手機、相機</li>
+            <li>不可帶腳架、自拍棒，不可錄影</li>
+            <li>穿口袋多的外套或褲子</li>
+          </ul>
+        </article>
+        <article class="packing-card">
+          <h3>收納</h3>
+          <ul>
+            <li>行李箱保留購物空間</li>
+            <li>山區 / 沙漠外套放在容易拿的位置</li>
+            <li>優勝美地備用衣物放車上</li>
+            <li>離線地圖與票券先存在手機</li>
+          </ul>
+        </article>
+        <article class="packing-card">
+          <h3>隨身包</h3>
+          <ul>
+            <li>護照、ESTA、機票、租車、飯店與活動預約</li>
+            <li>長榮資料：Booking Ref / Ticket Number 已遮罩；請看私有憑證</li>
+            <li>信用卡、debit card、駕照</li>
+            <li>手機、行動電源、短充電線</li>
+            <li>薄外套、眼藥水、口罩、常用藥</li>
+          </ul>
+        </article>
+        <article class="packing-card">
+          <h3>每天出門小包</h3>
+          <ul>
+            <li>水壺、防曬、太陽眼鏡、帽子</li>
+            <li>薄外套、濕紙巾、電解質</li>
+            <li>少量現金</li>
+            <li>羚羊谷當天改用口袋，不帶一般包包</li>
+          </ul>
+        </article>
+        <article class="packing-card">
+          <h3>車上常備</h3>
+          <ul>
+            <li>每人額外水與電解質</li>
+            <li>零食、垃圾袋、紙巾 / 濕紙巾</li>
+            <li>車充、備用外套、備用襪子</li>
+            <li>小急救包、暈車藥、防曬</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="food">
+      <div class="section-title">
+        <h2>用餐</h2>
+        <span>已訂位與待補</span>
+      </div>
+      <ul class="food-list">
+        <li class="food-item"><strong>05/18 19:15｜Hong Kong East Ocean Seafood Restaurant</strong><span>Emeryville｜已訂位</span></li>
+        <li class="food-item"><strong>05/20 18:00｜Peter Luger Steak House at Caesars Palace</strong><span>Caesars Palace｜已訂位</span></li>
+        <li class="food-item"><strong>05/24 10:30｜Mon Ami Gabi</strong><span>Las Vegas Strip｜已訂位</span></li>
+        <li class="food-item"><strong>06/04｜Californios（待確認）</strong><span>時間與地址待補；與 05/27 返台機票衝突</span></li>
+        <li class="food-item"><strong>待安排晚餐</strong><span>05/14 SFO、05/19 舊金山、05/23 Vegas、05/24 Vegas / 機場、Tahoe；Napa、Monterey 需先確認是否仍保留</span></li>
+      </ul>
+    </section>
+
+    <section class="section" id="sources">
+      <div class="section-title">
+        <h2>參考來源</h2>
+        <span>出發前請再查一次</span>
+      </div>
+      <ul class="food-list">
+        <li class="food-item"><strong>Yosemite Current Conditions</strong><span><a href="https://www.nps.gov/yose/planyourvisit/conditions.htm" target="_blank" rel="noreferrer">nps.gov/yose/planyourvisit/conditions.htm</a></span></li>
+        <li class="food-item"><strong>Yosemite NWS Forecast Map</strong><span><a href="https://www.nps.gov/yose/planyourvisit/weathermap.htm" target="_blank" rel="noreferrer">nps.gov/yose/planyourvisit/weathermap.htm</a></span></li>
+        <li class="food-item"><strong>Yosemite Visiting in May</strong><span><a href="https://www.nps.gov/yose/planyourvisit/may.htm" target="_blank" rel="noreferrer">nps.gov/yose/planyourvisit/may.htm</a></span></li>
+        <li class="food-item"><strong>San Francisco NWS Forecast</strong><span><a href="https://forecast.weather.gov/MapClick.php?zflg=1&amp;zoneid=CAZ006" target="_blank" rel="noreferrer">forecast.weather.gov San Francisco</a></span></li>
+        <li class="food-item"><strong>Las Vegas NWS Forecast</strong><span><a href="https://forecast.weather.gov/MapClick.php?textField1=36.1699&amp;textField2=-115.1398" target="_blank" rel="noreferrer">forecast.weather.gov Las Vegas</a></span></li>
+        <li class="food-item"><strong>Grand Canyon Weather and Climate</strong><span><a href="https://www.nps.gov/grca/learn/nature/weather.htm" target="_blank" rel="noreferrer">nps.gov/grca/learn/nature/weather.htm</a></span></li>
+        <li class="food-item"><strong>Grand Canyon Forecast / Roads</strong><span><a href="https://www.nps.gov/grca/planyourvisit/weather-condition.htm" target="_blank" rel="noreferrer">nps.gov/grca/planyourvisit/weather-condition.htm</a></span></li>
+        <li class="food-item"><strong>Page NWS Forecast</strong><span><a href="https://forecast.weather.gov/MapClick.php?lat=36.9147&amp;lon=-111.4558" target="_blank" rel="noreferrer">forecast.weather.gov Page</a></span></li>
+        <li class="food-item"><strong>South Lake Tahoe NWS Forecast</strong><span><a href="https://forecast.weather.gov/MapClick.php?lat=38.9332&amp;lon=-119.9843" target="_blank" rel="noreferrer">forecast.weather.gov South Lake Tahoe</a></span></li>
+        <li class="food-item"><strong>Antelope Canyon Tours FAQ</strong><span><a href="https://www.antelopecanyon.com/faq/" target="_blank" rel="noreferrer">antelopecanyon.com/faq</a></span></li>
+        <li class="food-item"><strong>Lower Antelope Canyon FAQ</strong><span><a href="https://www.lowercanyon.com/faq.php" target="_blank" rel="noreferrer">lowercanyon.com/faq.php</a></span></li>
+      </ul>
+    </section>
+
+    <p class="footer-note">資料整理日期：2026/05/13；氣象更新：2026/05/13。此 HTML 是手機查看的終端版本；請以最新預約憑證、官方網站與即時路況為準。</p>
+  </main>
+
+  <button class="now-btn" id="now-btn" type="button">定位目前時間</button>
+
+  <script>
+    const storagePrefix = "us-west-2026:";
+
+    document.querySelectorAll('input[type="checkbox"][data-key]').forEach((box) => {
+      const key = storagePrefix + box.dataset.key;
+      box.checked = localStorage.getItem(key) === "1";
+      box.addEventListener("change", () => {
+        localStorage.setItem(key, box.checked ? "1" : "0");
+      });
+    });
+
+    const dayCards = [...document.querySelectorAll(".day-card[data-date]")];
+    const chips = [...document.querySelectorAll(".date-chip")];
+    const nowBtn = document.getElementById("now-btn");
+    const currentStatusText = document.getElementById("current-status-text");
+    const nextStatusText = document.getElementById("next-status-text");
+
+    function formatDateKey(date) {
+      return [
+        date.getFullYear(),
+        String(date.getMonth() + 1).padStart(2, "0"),
+        String(date.getDate()).padStart(2, "0")
+      ].join("-");
+    }
+
+    function formatTime(mins) {
+      const hours = Math.floor(mins / 60);
+      const minutes = mins % 60;
+      return `${String(hours).padStart(2, "0")}:${String(minutes).padStart(2, "0")}`;
+    }
+
+    function parseEventMinutes(event) {
+      if (event.dataset.time) {
+        const explicit = event.dataset.time.match(/^(\d{1,2}):(\d{2})$/);
+        if (explicit) return Number(explicit[1]) * 60 + Number(explicit[2]);
+      }
+
+      const text = event.querySelector("time")?.textContent || "";
+      const match = text.match(/(\d{1,2}):(\d{2})/);
+      if (match) return Number(match[1]) * 60 + Number(match[2]);
+
+      if (text.includes("早上")) return 9 * 60;
+      if (text.includes("全天") || text.includes("白天")) return 10 * 60;
+      if (text.includes("午餐") || text.includes("用餐")) return 12 * 60;
+      if (text.includes("傍晚")) return 17 * 60 + 30;
+      if (text.includes("晚餐") || text.includes("晚上")) return 18 * 60 + 30;
+      if (text.includes("相機")) return 10 * 60;
+      if (text.includes("提醒")) return 23 * 60;
+      return null;
+    }
+
+    function eventDateKey(event) {
+      return event.dataset.date || event.closest(".day-card")?.dataset.date || "";
+    }
+
+    function eventLabel(event) {
+      const time = event.querySelector("time")?.textContent?.trim() || "";
+      const title = event.querySelector("strong")?.textContent?.trim() || "行程";
+      return time ? `${time} ${title}` : title;
+    }
+
+    function eventsForDate(dateKey) {
+      return [...document.querySelectorAll(".event")]
+        .map((event) => ({
+          event,
+          date: eventDateKey(event),
+          minutes: parseEventMinutes(event)
+        }))
+        .filter((item) => item.date === dateKey && item.minutes !== null)
+        .sort((a, b) => a.minutes - b.minutes);
+    }
+
+    function findCurrentEvent(dateKey, nowMinutes) {
+      const events = eventsForDate(dateKey);
+      let current = null;
+      let next = null;
+
+      for (const item of events) {
+        if (item.minutes <= nowMinutes) current = item;
+        if (item.minutes > nowMinutes && !next) next = item;
+      }
+
+      return { events, current, next };
+    }
+
+    function clearTimeState() {
+      document.querySelectorAll(".event.is-current, .event.is-next").forEach((event) => {
+        event.classList.remove("is-current", "is-next");
+      });
+      document.querySelectorAll(".day-card.is-today").forEach((card) => card.classList.remove("is-today"));
+      chips.forEach((chip) => chip.classList.remove("is-today", "is-next"));
+    }
+
+    function openParentDay(target) {
+      const day = target?.closest?.(".day-card");
+      if (day) {
+        day.open = true;
+        day.classList.add("is-today");
+      }
+      return day;
+    }
+
+    function updateCurrentPosition(scrollToTarget = false) {
+      clearTimeState();
+
+      const now = new Date();
+      const todayKey = formatDateKey(now);
+      const nowMinutes = now.getHours() * 60 + now.getMinutes();
+      const todayCard = dayCards.find((card) => card.dataset.date === todayKey);
+      const todayChip = chips.find((chip) => chip.dataset.date === todayKey);
+
+      if (todayCard || eventsForDate(todayKey).length) {
+        const info = findCurrentEvent(todayKey, nowMinutes);
+        let target = todayCard;
+        let currentLine = `今天 ${todayKey}，現在約 ${formatTime(nowMinutes)}。`;
+        let nextLine = "";
+
+        if (todayChip) todayChip.classList.add("is-today");
+        if (todayCard) {
+          todayCard.open = true;
+          todayCard.classList.add("is-today");
+        }
+
+        if (info.current) {
+          info.current.event.classList.add("is-current");
+          target = info.current.event;
+          currentLine += `目前定位到：${eventLabel(info.current.event)}。`;
+        } else if (info.next) {
+          target = info.next.event;
+          currentLine += "今天第一個可定位時間還沒到。";
+        } else {
+          currentLine += "今天沒有可定位的時間點。";
+        }
+
+        if (info.next) {
+          info.next.event.classList.add("is-next");
+          nextLine = `下一項：${eventLabel(info.next.event)}。`;
+        } else if (info.current) {
+          nextLine = "今天已沒有下一個可定位時間點。";
+        }
+
+        openParentDay(target);
+        currentStatusText.textContent = currentLine;
+        nextStatusText.textContent = nextLine;
+
+        if (scrollToTarget && target) {
+          target.scrollIntoView({ behavior: "smooth", block: "center" });
+          nowBtn.textContent = "已定位";
+          setTimeout(() => { nowBtn.textContent = "定位目前時間"; }, 1600);
+        }
+        return;
+      }
+
+      const futureCard = dayCards.find((card) => card.dataset.date > todayKey);
+      const targetCard = futureCard || dayCards[dayCards.length - 1];
+      const targetChip = chips.find((chip) => chip.dataset.date === targetCard?.dataset.date);
+
+      if (targetCard) {
+        targetCard.open = true;
+        targetCard.classList.add("is-today");
+        targetChip?.classList.add("is-next");
+        currentStatusText.textContent = futureCard
+          ? `目前不在旅行日期內，下一個行程日是 ${targetCard.dataset.date}。`
+          : `目前已超過主要行程，最後一個行程日是 ${targetCard.dataset.date}。`;
+        nextStatusText.textContent = "";
+        if (scrollToTarget) targetCard.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }
+
+    updateCurrentPosition(false);
+    nowBtn.addEventListener("click", () => updateCurrentPosition(true));
+
+    chips.forEach((chip) => {
+      chip.addEventListener("click", () => {
+        const target = document.querySelector(chip.getAttribute("href"));
+        if (target) target.open = true;
+      });
+    });
+
+    setInterval(() => updateCurrentPosition(false), 60 * 1000);
+  </script>
+</body>
+</html>
